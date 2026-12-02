@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Recruiters and hiring managers evaluating Ghaith Aroudaki for frontend development roles.
+Recruiters and hiring managers evaluating Ghaith Aroudaki for full-stack and frontend development roles.
 
 ## Product Purpose
 
@@ -28,8 +28,8 @@ Visitors typically scan the site during a hiring or sourcing workflow, often on 
 - Must remain responsive and accessible across desktop and mobile web.
 - Must preserve real project links and contact links already present in the repository.
 - Projects without a live URL must not render empty navigation targets.
-- Technical skills are grouped into Frontend, Backend & Databases, and Developer Tools & Platforms.
-- Security-related tools and skills are excluded from the Technical Skills section.
+- Technical skills mirror the résumé groups: Frontend & Mobile, Backend & Data, Tools & AI, and Languages.
+- Site content is sourced from the résumé PDF in `public/`; keep both in sync.
 
 ## Brand Commitments
 
@@ -39,7 +39,7 @@ Visitors typically scan the site during a hiring or sourcing workflow, often on 
 
 ## Evidence on Hand
 
-- Live project links and GitHub repositories in `src/sections/Projects.jsx`.
+- Live project links, GitHub repositories, experience and skills data at the top of `src/App.jsx`.
 - Education, experience, and location details in the existing portfolio sections.
 - Existing deployed portfolio at `https://www.ghaitharoudaki.me/`.
 

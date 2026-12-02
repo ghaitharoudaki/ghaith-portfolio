@@ -4,7 +4,7 @@
 <!-- OWN-WORLD: Black-first surfaces, cool blue instrument lights, a red saucer and violet beam, graphite structure, and white typography; Apple-style system typography leads navigation and skills. -->
 <!-- STORY: A recruiter sees the role, understands the craft, scans real work, verifies experience, and reaches out without hunting for the next step. -->
 <!-- FIRST VIEWPORT: A fixed minimal nav sits over a still black field; oversized two-line name type anchors the left, an interactive 3D UFO with a violet beam occupies the right, and work/contact actions sit below the introduction. -->
-<!-- FORM: Editorial specimen / sequential inspection. The page moves from identity to stack to selected work to experience to one memorable hackathon highlight, then closes with a direct contact action. -->
+<!-- FORM: Editorial specimen / sequential inspection. The page moves from identity (with proof stats and a résumé download) to summary, experience, selected work, stack, education and one memorable hackathon highlight, then closes with a direct contact action. -->
 
 ## Tokens
 
@@ -28,5 +28,7 @@
 
 - One restrained reveal language for entering content.
 - Links are explicit text actions with directional arrows.
-- Theme toggle is always available in the first viewport.
+- The résumé PDF (`public/Ghaith_Aroudaki_Resume.pdf`) is one click away from the nav, hero, contact and footer.
+- Nav highlights the section currently in view.
+- Project rows expose explicit Live and Code actions; private builds are labelled instead of linked.
 - Email copy action provides immediate confirmation with a check state.
