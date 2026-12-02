@@ -1,3 +1,5 @@
+import { RESUME_URL } from "../data/resume";
+
 export default function Footer() {
   return (
     <footer className="footer">
@@ -9,8 +11,11 @@ export default function Footer() {
         <a href="https://linkedin.com/in/ghaitharoudaki" target="_blank" rel="noopener noreferrer">
           LinkedIn
         </a>
-        <a href="/Ghaith_Aroudaki_Resume.pdf" download>
-          Résumé
+        <a href={RESUME_URL} target="_blank" rel="noopener noreferrer">
+          View résumé
+        </a>
+        <a href={RESUME_URL} download>
+          Download PDF
         </a>
       </div>
     </footer>

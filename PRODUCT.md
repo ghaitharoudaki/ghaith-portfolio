@@ -28,8 +28,10 @@ Visitors typically scan the site during a hiring or sourcing workflow, often on 
 - Must remain responsive and accessible across desktop and mobile web.
 - Must preserve real project links and contact links already present in the repository.
 - Projects without a live URL must not render empty navigation targets.
-- Technical skills mirror the résumé groups: Frontend & Mobile, Backend & Data, Tools & AI, and Languages.
+- Technical skills mirror the résumé groups: Frontend & DevOps, Backend & Data, Tools, AI-Assisted, and Languages.
 - Site content is sourced from the résumé PDF in `public/`; keep both in sync.
+- The phone number is intentionally not shown on the site.
+- Résumé is offered as both "view" (new tab) and "download".
 
 ## Brand Commitments
 

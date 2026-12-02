@@ -11,7 +11,6 @@ import {
   Lock,
   Mail,
   MapPin,
-  Phone,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
@@ -19,11 +18,9 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Ufo3dShape from "./components/Ufo3dShape";
+import ResumeActions from "./components/ResumeActions";
 
-const RESUME_URL = "/Ghaith_Aroudaki_Resume.pdf";
 const EMAIL = "ghaitharoudaki11@gmail.com";
-const PHONE_DISPLAY = "+963 969 263 000";
-const PHONE_HREF = "tel:+963969263000";
 
 const stats = [
   { value: "2", label: "Startups co-founded" },
@@ -82,16 +79,20 @@ const projects = [
 
 const skillGroups = [
   {
-    title: "Frontend & Mobile",
-    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML / CSS", "Vite", "Expo (React Native)"],
+    title: "Frontend & DevOps",
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML / CSS", "Vite", "Expo (React Native)", "Docker"],
   },
   {
     title: "Backend & Data",
     skills: ["Node.js", "Express", "Supabase (Postgres, Auth)", "REST APIs", "Webhooks", "CyberSource", "Zoho", "Cloudinary"],
   },
   {
-    title: "Tools & AI",
-    skills: ["Git & GitHub", "Vercel", "Railway", "Figma", "GitHub Copilot", "Lovable", "Agent-assisted development"],
+    title: "Tools",
+    skills: ["Git & GitHub", "Vercel", "Railway", "Figma", "Qwen", "Ollama", "OpenRouter"],
+  },
+  {
+    title: "AI-Assisted",
+    skills: ["LLM integration", "Prompt design", "Agent-assisted development", "GitHub Copilot", "Lovable"],
   },
   {
     title: "Languages",
@@ -233,9 +234,7 @@ function Hero() {
           <a href="#projects" className="button button-primary">
             See the work <ArrowDownRight size={17} />
           </a>
-          <a href={RESUME_URL} className="button button-ghost" download>
-            Download résumé <Download size={15} />
-          </a>
+          <ResumeActions />
         </motion.div>
         <motion.dl className="hero-stats" variants={reveal}>
           {stats.map((stat) => (
@@ -479,9 +478,7 @@ function Contact() {
               <a className="button button-coral" href={`mailto:${EMAIL}`}>
                 Start a conversation <Mail size={16} />
               </a>
-              <a className="button button-outline" href={RESUME_URL} download>
-                Résumé PDF <Download size={15} />
-              </a>
+              <ResumeActions variant="outline" />
             </div>
           </div>
           <div className="contact-details">
@@ -491,11 +488,6 @@ function Contact() {
               <button onClick={copyEmail} aria-label={copied ? "Email copied" : "Copy email address"}>
                 {copied ? <Check size={15} /> : <Copy size={15} />}
               </button>
-            </div>
-            <div className="contact-line">
-              <span>Phone</span>
-              <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
-              <Phone size={15} aria-hidden="true" />
             </div>
             <div className="contact-line">
               <span>Based</span>

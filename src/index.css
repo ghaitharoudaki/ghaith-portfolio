@@ -391,6 +391,72 @@ a {
   flex-shrink: 0;
 }
 
+.resume-split {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid rgba(245, 247, 250, 0.32);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.resume-split a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: inherit;
+}
+
+.resume-view {
+  padding: 0.95rem 1.15rem;
+}
+
+.resume-download {
+  justify-content: center;
+  min-width: 2.9rem;
+  border-left: 1px solid;
+  border-left-color: inherit;
+}
+
+.resume-split-ghost {
+  color: var(--ink);
+}
+
+.resume-split-ghost a:hover,
+.resume-split-nav a:hover {
+  background: rgba(255, 91, 82, 0.12);
+  color: var(--coral);
+}
+
+.resume-split-outline {
+  border-color: currentColor;
+}
+
+.resume-split-outline a:hover {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.resume-split-compact {
+  border-color: rgba(255, 91, 82, 0.72);
+  font-family: var(--ui);
+  font-size: 0.68rem;
+}
+
+.resume-split-compact .resume-view {
+  gap: 0.45rem;
+  padding: 0.6rem 0.8rem;
+}
+
+.resume-split-compact .resume-download {
+  min-width: 2.3rem;
+}
+
+.resume-split-compact svg {
+  color: var(--coral);
+}
+
 .button-coral {
   background: var(--coral);
   color: var(--ink);
@@ -986,7 +1052,7 @@ a {
 
 @media (max-width: 900px) {
   .nav-links { gap: 0.8rem; }
-  .nav-cta { display: none; }
+  .nav-cta-wrap { display: none; }
   .ufo-three-scene { right: 2vw; width: min(48vw, 520px); height: min(52vw, 520px); }
   .section-grid { grid-template-columns: 1fr; gap: 3rem; }
   .section-title h2 { max-width: none; }

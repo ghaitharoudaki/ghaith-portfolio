@@ -1,4 +1,6 @@
-import { Download, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import ResumeActions from "./ResumeActions";
+import { RESUME_URL } from "../data/resume";
 import { useEffect, useState } from "react";
 
 const links = [
@@ -61,13 +63,16 @@ export default function Navbar() {
             <span>{number}</span>{label}
           </a>
         ))}
-        <a className="nav-resume-mobile" href="/Ghaith_Aroudaki_Resume.pdf" download>
+        <a className="nav-resume-mobile" href={RESUME_URL} target="_blank" rel="noopener noreferrer">
+          <span>↗</span>View résumé
+        </a>
+        <a className="nav-resume-mobile" href={RESUME_URL} download>
           <span>↓</span>Download résumé
         </a>
       </nav>
-      <a className="nav-cta" href="/Ghaith_Aroudaki_Resume.pdf" download>
-        Résumé <Download size={13} />
-      </a>
+      <div className="nav-cta-wrap">
+        <ResumeActions variant="nav" compact />
+      </div>
       <button
         className="nav-menu"
         onClick={() => setOpen((value) => !value)}
