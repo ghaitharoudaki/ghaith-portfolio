@@ -116,7 +116,6 @@ a {
 }
 
 .nav-links a,
-.nav-cta,
 .nav-menu {
   font-family: var(--ui);
   font-size: 0.68rem;
@@ -131,8 +130,7 @@ a {
   color: var(--ink-soft);
 }
 
-.nav-links a:hover,
-.nav-cta:hover {
+.nav-links a:hover {
   color: var(--coral);
 }
 
@@ -148,11 +146,6 @@ a {
   display: none !important;
 }
 
-.nav-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-}
 
 .skip-link {
   position: absolute;
@@ -179,14 +172,7 @@ a {
   white-space: nowrap;
 }
 
-.nav-cta {
-  padding: 0.65rem 0.85rem;
-  border: 1px solid rgba(255, 91, 82, 0.72);
-}
 
-.nav-cta svg {
-  color: var(--coral);
-}
 
 .nav-menu {
   display: none;
