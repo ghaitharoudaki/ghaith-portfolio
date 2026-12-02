@@ -212,7 +212,6 @@ function Hero() {
         variants={{ visible: { transition: { staggerChildren: 0.11 } } }}
       >
         <motion.p className="hero-kicker" variants={reveal}>
-          <span className="status-dot" aria-hidden="true" />
           Full-stack web developer <span>·</span> React, TypeScript &amp; Node.js
         </motion.p>
         <motion.h1 variants={reveal}>

@@ -15,7 +15,8 @@
 - Beam violet: `#7664c5`
 - White: `#f5f7fa`
 - Display/type family: system UI / SF Pro fallback
-- Metadata family: IBM Plex Mono
+- Metadata family: Geist Mono (self-hosted via @fontsource-variable)
+- Tag / chip family: Geist, pill-shaped
 
 ## Composition
 

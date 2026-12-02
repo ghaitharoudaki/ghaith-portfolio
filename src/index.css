@@ -14,7 +14,8 @@
   --violet: #7664c5;
   --mint: #73e6c5;
   --white: #050607;
-  --mono: "IBM Plex Mono", monospace;
+  --mono: "Geist Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+  --chip: "Geist Variable", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   --ui: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
 }
@@ -233,14 +234,6 @@ a {
   color: var(--coral);
 }
 
-.hero-kicker .status-dot {
-  width: 0.45rem;
-  height: 0.45rem;
-  border-radius: 50%;
-  background: var(--mint);
-  box-shadow: 0 0 0 4px rgba(115, 230, 197, 0.14);
-  animation: pulse 2.4s ease-in-out infinite;
-}
 
 .hero-intro strong {
   color: var(--ink);
@@ -662,11 +655,14 @@ a {
 
 .skill-list span,
 .project-tech span {
-  padding: 0.38rem 0.55rem;
+  padding: 0.4rem 0.7rem;
   border: 1px solid rgba(148, 163, 184, 0.32);
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.03em;
+  border-radius: 999px;
+  font-family: var(--chip);
+  font-size: 0.8rem;
+  font-weight: 450;
+  letter-spacing: -0.005em;
+  line-height: 1.2;
 }
 
 .project-row {
